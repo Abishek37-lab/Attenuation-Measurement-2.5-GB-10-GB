@@ -75,10 +75,15 @@ Your report should contain:
 - **Pre-lab Calculations**  
 
 - **Screenshots** of layout and results (including eye diagrams)  
-
-- **Summary Table** for each simulation:
-  | Fiber Length (km) | Received Power (dBm) | Q Factor | BER |
-  |-------------------|-----------------------|----------|-----|
+<img width="1600" height="834" alt="WhatsApp Image 2026-07-31 at 9 04 44 AM" src="https://github.com/user-attachments/assets/29d39539-ced8-4fa3-87b1-cb428799612b" />
+<img width="1599" height="837" alt="WhatsApp Image 2026-07-31 at 8 57 37 AM" src="https://github.com/user-attachments/assets/ddd64464-7e25-4302-9ae9-6fa6cc7861fe" />
+<img width="1600" height="834" alt="WhatsApp Image 2026-07-31 at 8 58 03 AM" src="https://github.com/user-attachments/assets/bf678d30-2426-4e86-9a59-43fda7fb6279" />
+<img width="1600" height="833" alt="WhatsApp Image 2026-07-31 at 8 58 34 AM" src="https://github.com/user-attachments/assets/da2d1e7d-1f63-4a32-8e29-e001a0765cb0" />
   
 
-- **Written Summary** of observations and explanations of differences.  
+- **Written Summary** of observations and explanations of differences.
+- <img width="1280" height="1150" alt="WhatsApp Image 2026-12-10 at 9 18 21 AM" src="https://github.com/user-attachments/assets/a3b7a7e5-77c7-4eed-85b3-e20ec49101c3" />
+
+##result
+
+Thus the Experiment was succesfully completed and output is verified.
